@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sosyal Bilgiler 7 · Ezber Listesi</title>
+<meta name="description" content="7. sınıf Sosyal Bilgiler 2. öğrenme alanı: yalnızca ezberlenecekler. Solda Türkçe, sağda Arapça.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600;700&family=Readex+Pro:wght@400;500;600;700&display=swap">
+<style>
+:root{--bg:#f5f6fa;--card:#fff;--paper:#fbfaf6;--ink:#162033;--muted:#5a6377;--line:#dde2ec;--onu:#fff;
+  --cA:#1f5fbf;--cAs:#e8f0fc;--cB:#b0600d;--cBs:#fdf0e2;
+  --ok:#1d7a3a;--oks:#e6f4ea;--bad:#b3402a;--bads:#fbebe7;--tip:#9a6a00;--tips:#fdf5e1;
+  --f-tr:"Lexend","Segoe UI",system-ui,sans-serif;--f-ar:"Readex Pro","Segoe UI",Tahoma,sans-serif;color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0e131d;--card:#161d2a;--paper:#1b2331;--ink:#e6eaf2;--muted:#9aa4b8;--line:#2a3445;--onu:#0e131d;
+  --cA:#7fb0f5;--cAs:#162a47;--cB:#f0a85a;--cBs:#38271a;--ok:#5fcf7f;--oks:#173022;--bad:#f08a72;--bads:#3a211c;--tip:#e8b94a;--tips:#332a14;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0e131d;--card:#161d2a;--paper:#1b2331;--ink:#e6eaf2;--muted:#9aa4b8;--line:#2a3445;--onu:#0e131d;
+  --cA:#7fb0f5;--cAs:#162a47;--cB:#f0a85a;--cBs:#38271a;--ok:#5fcf7f;--oks:#173022;--bad:#f08a72;--bads:#3a211c;--tip:#e8b94a;--tips:#332a14;color-scheme:dark}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:16px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 var(--f-tr)}
+[lang="ar"],.ar{font-family:var(--f-ar)}
+.ar{direction:rtl;text-align:right}
+a{color:inherit}
+h1,h2,h3{line-height:1.25;margin:0;text-wrap:balance}
+p{margin:0}
+b{font-weight:600}
+bdi{unicode-bidi:isolate}
+.tA{--c:var(--cA);--cs:var(--cAs)}.tB{--c:var(--cB);--cs:var(--cBs)}
+
+main{max-width:1000px;margin:0 auto;padding:20px 16px 70px;display:grid;gap:22px}
+.back{font-size:14px;color:var(--muted);text-decoration:none;justify-self:start;padding:6px 0}
+.back:hover{color:var(--ink)}
+header{display:grid;gap:6px}
+.kicker{font-size:13px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+h1{font-size:clamp(1.6rem,4vw,2.2rem)}
+header p{color:var(--muted)}
+header .ar{font-family:var(--f-ar);direction:rtl;text-align:right}
+.jump{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+.jump a{font:600 13.5px var(--f-tr);text-decoration:none;padding:7px 12px;border-radius:999px;background:var(--cs);color:var(--c)}
+section{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;scroll-margin-top:12px}
+section>h2{margin:0;padding:14px 18px;background:var(--c);color:var(--onu);font-size:1.15rem;display:flex;flex-wrap:wrap;gap:4px 14px;align-items:baseline;justify-content:space-between}
+section>h2 span{font:500 1rem var(--f-ar)}
+table{width:100%;border-collapse:collapse;table-layout:fixed}
+th,td{padding:9px 14px;border-bottom:1px solid var(--line);vertical-align:top;overflow-wrap:anywhere;text-align:left}
+tr:last-child td{border-bottom:0}
+thead th{font-size:12px;letter-spacing:.05em;text-transform:uppercase;color:var(--muted);background:var(--cs);padding:7px 14px}
+thead th:last-child{text-align:right;font-family:var(--f-ar)}
+td:first-child{border-right:1px solid var(--line)}
+td:last-child{font-family:var(--f-ar);direction:rtl;text-align:right;line-height:1.85;font-size:1.03em}
+tr.g td{background:var(--cs);color:var(--c);font-weight:700;font-size:14px;padding:6px 14px}
+td b{color:var(--c);font-weight:600}
+tr:not(.g):nth-child(even) td{background:color-mix(in srgb,var(--cs) 35%,transparent)}
+.gl{width:100%;table-layout:auto}
+.gl th,.gl td{text-align:left}
+.gl td:nth-child(2){color:var(--muted)}
+.gl td:last-child{font-family:var(--f-ar);direction:rtl;text-align:right}
+.gl thead th:nth-child(2){text-align:left}
+.gl td:first-child{border-right:1px solid var(--line);font-weight:600}
+.gl td:nth-child(2){border-right:1px solid var(--line)}
+@media (max-width:620px){body{font-size:14.5px}main{padding:14px 10px 50px}th,td{padding:7px 8px}td:last-child{font-size:1em}.gl{font-size:13.5px}}
+@media print{.back,.jump{display:none}body{background:#fff}section{break-inside:avoid-page}tr{break-inside:avoid}}
+</style>
+</head>
+<body>
+<main>
+<a class="back" href="../">← Tüm konu anlatımı · الشرح الكامل · Full explanation</a>
+<header id="top">
+  <p class="kicker">7. Sınıf Sosyal Bilgiler · 2. Öğrenme Alanı</p>
+  <h1>Ezber Listesi</h1>
+  <p>Sadece ezberlenecekler, kısa. Solda Türkçe, sağda Arapça. İngilizce karşılıklar en alttaki terimler tablosunda.</p>
+  <p class="ar" lang="ar">فقط ما يجب حفظه، باختصار. التركية على اليسار والعربية على اليمين. والمقابلات الإنجليزية في جدول المصطلحات في آخر الصفحة.</p>
+  <nav class="jump" aria-label="Bölümler">
+    <a href="#a" style="--c:var(--cA);--cs:var(--cAs)">A · Ülkemizin rolü</a>
+    <a href="#olay" style="--c:var(--cA);--cs:var(--cAs)">Örnek olay → kavram</a>
+    <a href="#b" style="--c:var(--cB);--cs:var(--cBs)">B · Küreselleşme</a>
+    <a href="#terimler" style="--c:var(--cB);--cs:var(--cBs)">Terimler</a>
+  </nav>
+</header>
+<section class="tA" id="a"><h2>A · Ülkemizin Rolü <span lang="ar" dir="rtl">دور بلدنا</span></h2><table><thead><tr><th>Türkçe</th><th>العربية</th></tr></thead><tbody><tr class="g"><td>Barış · Savaş</td><td>السلام · الحرب</td></tr><tr><td><b>Barış:</b> karşılıklı saygı, güven ve anlayışla çatışmadan bir arada yaşamak.</td><td><b>السلام:</b> العيش معاً بلا صراع باحترام وثقة وتفاهم.</td></tr><tr><td><b>Dünya barışı için:</b> dostça ilişkiler · diyalog ve uzlaşma · ortak değerler, farklılıklara saygı · uluslararası hukuk · yardımlaşma ve iş birliği.</td><td><b>للسلام العالمي:</b> علاقات ودّية · حوار وتوافق · قيم مشتركة واحترام الاختلاف · قانون دولي · تعاون ومساعدة.</td></tr><tr><td><b>Savaş:</b> can-mal güvenliğini tehdit eden, düzeni bozan, büyük yıkımlara yol açan olaylar. Türkiye: <b>arabulucu, uzlaştırıcı</b>.</td><td><b>الحرب:</b> أحداث تهدد الأرواح والأموال وتخلّ بالنظام وتسبب دماراً. وتركيا: <b>وسيط وتوفيقي</b>.</td></tr><tr class="g"><td>Göç · Mülteci</td><td>الهجرة · اللاجئ</td></tr><tr><td><b>Göç:</b> güvenli ortam / daha iyi yaşam için başka yere taşınma. <b>Mülteci:</b> savaş, çatışma, baskı yüzünden ülkesini terk etmek zorunda kalan.</td><td><b>الهجرة:</b> الانتقال لبيئة آمنة أو حياة أفضل. <b>اللاجئ:</b> من اضطر لترك بلده بسبب الحرب أو الصراع أو الاضطهاد.</td></tr><tr><td><b>Türkiye'nin göç yaklaşımı:</b> insan hakları ve güvenlik · göçmenlerin korunması ve uyumu · aile bütünlüğü · düzensiz göçle mücadele.</td><td><b>موقف تركيا:</b> حقوق الإنسان والأمن · حماية المهاجرين وتكيّفهم · وحدة الأسرة · مكافحة الهجرة غير النظامية.</td></tr><tr><td>Mültecilere: <b>eğitim, sağlık, barınma, istihdam</b> desteği. (Örnek: Suriye.)</td><td>للاجئين: دعم <b>التعليم والصحة والسكن والتوظيف</b>. (مثال: سوريا)</td></tr><tr class="g"><td>İnsani yardım</td><td>المساعدات الإنسانية</td></tr><tr><td><b>İnsani yardım:</b> savaş, afet, yoksullukta temel ihtiyaçları karşılama. Kapsam: gıda ve temiz su · ilaç ve sağlık · barınma ve kıyafet · eğitim.</td><td><b>المساعدات الإنسانية:</b> تلبية الاحتياجات الأساسية في الحرب والكوارث والفقر: غذاء وماء · دواء وصحة · مأوى وملابس · تعليم.</td></tr><tr><td><b>Kızılay:</b> gıda, giysi, sağlık, barınma · <b>AFAD:</b> afet-acil durum, kurtarma-arama · <b>TİKA:</b> eğitim, sağlık, kalkınma projeleri.</td><td><b>الهلال الأحمر:</b> غذاء وملابس وصحة ومأوى · <b>آفاد:</b> الكوارث والطوارئ والإنقاذ · <b>تيكا:</b> مشاريع التعليم والصحة والتنمية.</td></tr><tr class="g"><td>İklim krizi · Değerler</td><td>أزمة المناخ · القيم</td></tr><tr><td><b>Küresel iklim krizi:</b> fosil yakıt, orman kesimi, sanayileşme → fazla <b>sera gazı</b>. Sonuç: kuraklık-su azalması · sel-aşırı hava · sıcaklık artışı · canlıların yaşam alanı zarar görür.</td><td><b>أزمة المناخ:</b> وقود أحفوري وقطع الغابات وتصنيع ← غازات دفيئة كثيرة. النتائج: جفاف ونقص مياه · فيضانات وطقس متطرف · ارتفاع الحرارة · تضرر موائل الكائنات.</td></tr><tr><td>Türkiye: <b>Yeşil Dönüşüm Vizyonu</b> · <b>2053 Sıfır Emisyon Hedefi</b> · uluslararası iş birliği.</td><td>تركيا: <b>رؤية التحول الأخضر</b> · <b>هدف صفر انبعاثات 2053</b> · التعاون الدولي.</td></tr><tr><td><b>Dayanışma değerleri:</b> yardımseverlik · dayanışma · fedakârlık · empati.</td><td><b>قيم التضامن:</b> مساعدة الآخرين · التضامن · التضحية · التعاطف.</td></tr></tbody></table></section>
+<section class="tA" id="olay"><h2>A · Örnek olay → kavram <span lang="ar" dir="rtl">الحدث ← المفهوم</span></h2><table><thead><tr><th>Türkçe</th><th>العربية</th></tr></thead><tbody><tr class="g"><td>Örnek olay → kavram (çok çıkar)</td><td>الحدث ← المفهوم (يتكرر كثيراً)</td></tr><tr><td>Türkiye'nin Rusya ve Ukrayna arasındaki görüşmelere ev sahipliği yapması → <b>Arabuluculuk</b></td><td>استضافة تركيا للمحادثات بين روسيا وأوكرانيا ← <b>الوساطة</b></td></tr><tr><td>Gazze'ye gıda ve ilaç gönderilmesi → <b>İnsani yardım</b></td><td>إرسال الغذاء والدواء إلى غزة ← <b>مساعدات إنسانية</b></td></tr><tr><td>Savaş nedeniyle insanların ülkelerini terk etmesi → <b>Göç</b></td><td>ترك الناس بلادهم بسبب الحرب ← <b>هجرة</b></td></tr><tr><td>Savaş nedeniyle başka ülkeye sığınan kişiler → <b>Mülteci</b></td><td>الأشخاص الذين لجأوا إلى بلد آخر بسبب الحرب ← <b>لاجئون</b></td></tr><tr><td>Somali'de hastane desteği sunulması → <b>Sağlık desteği</b></td><td>تقديم دعم لمستشفى في الصومال ← <b>دعم صحي</b></td></tr><tr><td>Depremzedeler için yardım toplanması → <b>Dayanışma, yardımlaşma</b></td><td>جمع المساعدات لمتضرري الزلزال ← <b>تضامن وتعاون</b></td></tr><tr><td>Ülkelerin iklim değişikliğiyle mücadelede ortak hareket etmesi → <b>Uluslararası iş birliği</b></td><td>تحرك الدول معاً لمواجهة تغيّر المناخ ← <b>تعاون دولي</b></td></tr></tbody></table></section>
+<section class="tB" id="b"><h2>B · Küreselleşme <span lang="ar" dir="rtl">العولمة</span></h2><table><thead><tr><th>Türkçe</th><th>العربية</th></tr></thead><tbody><tr class="g"><td>Tanım</td><td>التعريف</td></tr><tr><td><b>Küreselleşme:</b> dünyanın ekonomik, kültürel, siyasi olarak birbirine daha bağlı hâle gelmesi. Ulaşım ve iletişim teknolojisi hızlandırdı.</td><td><b>العولمة:</b> زيادة ترابط العالم اقتصادياً وثقافياً وسياسياً، وقد سرّعها تطور النقل والاتصال.</td></tr><tr><td><b>Altı alan:</b> ekonomi · ulaşım · iletişim · kültür · sağlık · çevre (+ birey, toplum).</td><td><b>ستة مجالات:</b> اقتصاد · نقل · اتصال · ثقافة · صحة · بيئة (+ فرد ومجتمع).</td></tr><tr class="g"><td>Ekonomi</td><td>الاقتصاد</td></tr><tr><td><b>Olumlu:</b> dünya ticareti gelişti · ürünlere ulaşım kolay · uluslararası şirketler · e-ticaret.</td><td><b>إيجابي:</b> تطور التجارة العالمية · سهولة الحصول على المنتجات · شركات دولية · تجارة إلكترونية.</td></tr><tr><td><b>Olumsuz:</b> zenginlik adil paylaşılmaz · küçük yerel işletmeler zorlanır · aşırı tüketim, kaynak kullanımı.</td><td><b>سلبي:</b> الثروة لا تُوزّع بعدالة · تعثّر المحال المحلية الصغيرة · استهلاك مفرط واستنزاف للموارد.</td></tr><tr class="g"><td>Ulaşım · İletişim</td><td>النقل · الاتصال</td></tr><tr><td><b>Ulaşım:</b> hızlı araçlar, büyük taşıma kapasitesi · iş ve turizm seyahati · etkileşim · ürün taşıma, uluslararası ticaret.</td><td><b>النقل:</b> وسائل أسرع وطاقة أكبر · سفر للعمل والسياحة · تفاعل · نقل البضائع والتجارة الدولية.</td></tr><tr><td><b>Orta Koridor:</b> Çin → Kazakistan → Hazar Denizi → Azerbaycan → Gürcistan → <b>Türkiye</b> → Avrupa.</td><td><b>الممر الأوسط:</b> الصين ← كازاخستان ← بحر قزوين ← أذربيجان ← جورجيا ← <b>تركيا</b> ← أوروبا.</td></tr><tr><td><b>İletişim:</b> genel ağ ve mobil cihazla bilgiye ulaşma, paylaşma · görüntülü/sesli görüşme · gelişmeler anında takip · trafik takibi · e-ticaret, çevrim içi eğitim ve sağlık.</td><td><b>الاتصال:</b> الوصول للمعلومات ومشاركتها عبر الإنترنت · مكالمات مرئية وصوتية · متابعة الأحداث فوراً · متابعة المرور · تجارة وتعليم وصحة عبر الإنترنت.</td></tr><tr class="g"><td>Kültür</td><td>الثقافة</td></tr><tr><td><b>Olumlu:</b> farklı kültürler tanınır · etkileşim ve çeşitlilik artar · kültürel miras başka ülkelerde tanınır.</td><td><b>إيجابي:</b> التعرف على ثقافات مختلفة · زيادة التفاعل والتنوع · التعريف بالتراث في بلدان أخرى.</td></tr><tr><td><b>Olumsuz:</b> kültür ögeleri başka kültürlere yerleşir · yerel kültür zayıflar · popüler kültür alışkanlıkları değiştirir · yabancı kelime aşırı kullanımı dile zarar verir.</td><td><b>سلبي:</b> انتقال عناصر الثقافة إلى ثقافات أخرى · ضعف الثقافة المحلية · الثقافة الشعبية تغيّر العادات · الإفراط في الكلمات الأجنبية يضر باللغة.</td></tr><tr class="g"><td>Sağlık</td><td>الصحة</td></tr><tr><td><b>Olumlu:</b> teşhis ve tedavi kolaylaştı · başka ülkede tedavi · araştırma sonuçları paylaşılır.</td><td><b>إيجابي:</b> سهولة التشخيص والعلاج · العلاج في بلدان أخرى · تبادل نتائج الأبحاث.</td></tr><tr><td><b>Olumsuz:</b> salgınlar kısa sürede birçok ülkeye yayılır (<b>COVID-19</b>).</td><td><b>سلبي:</b> الأوبئة تنتشر بسرعة في بلدان كثيرة (<b>كوفيد-19</b>).</td></tr><tr class="g"><td>Çevre</td><td>البيئة</td></tr><tr><td><b>Neden:</b> artan üretim, tüketim, ulaşım → doğal kaynakları daha çok kullanma.</td><td><b>السبب:</b> زيادة الإنتاج والاستهلاك والنقل ← استخدام أكبر للموارد الطبيعية.</td></tr><tr><td><b>Sorunlar:</b> karbon salınımı ve küresel ısınma · iklim krizi · çevre ve su kirliliği · ormansızlaşma ve erozyon · yaşam alanlarının tahribi · biyolojik çeşitliliğin azalması · atıkların artması, bilinçsiz kaynak kullanımı.</td><td><b>المشكلات:</b> انبعاثات الكربون والاحتباس الحراري · أزمة المناخ · تلوث البيئة والمياه · إزالة الغابات والتعرية · تدمير الموائل · تراجع التنوع الحيوي · زيادة النفايات واستخدام الموارد بلا وعي.</td></tr><tr><td><b>Çözüm:</b> tasarruf · israftan kaçınma · geri dönüşüm · bilinçli üretim ve tüketim. <b>İlke: yerelden evrensele.</b></td><td><b>الحل:</b> التوفير · تجنب الإسراف · إعادة التدوير · إنتاج واستهلاك واعيان. <b>المبدأ: من المحلي إلى العالمي.</b></td></tr><tr class="g"><td>Birey · Toplum</td><td>الفرد · المجتمع</td></tr><tr><td><b>Birey:</b> farklı kültürleri tanır, yeni bilgi öğrenir · bilgiye ulaşma, iletişim kolay · <b>bilinçli tüketici</b>, medyayı <b>eleştirel</b> değerlendir, <b>milli-manevi değerleri</b> koru.</td><td><b>الفرد:</b> يتعرف على ثقافات ويتعلم معارف جديدة · سهولة الوصول والتواصل · <b>مستهلك واعٍ</b>، ويقيّم الإعلام <b>نقدياً</b>، ويحافظ على <b>قيمه الوطنية والروحية</b>.</td></tr><tr><td><b>Toplum:</b> etkileşim artar · kültürel çeşitlilik ve benzeşme · yerel kültür ve milli değerler zayıflayabilir · popüler kültür yayılır · çevre sorunları artabilir.</td><td><b>المجتمع:</b> يزداد التفاعل · تنوع وتشابه ثقافي · قد تضعف الثقافة المحلية والقيم الوطنية · تنتشر الثقافة الشعبية · قد تزداد المشكلات البيئية.</td></tr></tbody></table></section>
+<section class="tB" id="terimler"><h2>Terimler <span lang="ar" dir="rtl">المصطلحات</span></h2><table class="gl"><thead><tr><th>Türkçe</th><th>English</th><th>العربية</th></tr></thead><tbody><tr><td>Barış</td><td>Peace</td><td lang='ar' dir='rtl'>السلام</td></tr><tr><td>Savaş</td><td>War</td><td lang='ar' dir='rtl'>الحرب</td></tr><tr><td>Göç</td><td>Migration</td><td lang='ar' dir='rtl'>الهجرة</td></tr><tr><td>Mülteci</td><td>Refugee</td><td lang='ar' dir='rtl'>لاجئ</td></tr><tr><td>İnsani yardım</td><td>Humanitarian aid</td><td lang='ar' dir='rtl'>مساعدات إنسانية</td></tr><tr><td>Arabuluculuk</td><td>Mediation</td><td lang='ar' dir='rtl'>الوساطة</td></tr><tr><td>Dayanışma</td><td>Solidarity</td><td lang='ar' dir='rtl'>التضامن</td></tr><tr><td>Yardımseverlik</td><td>Helpfulness</td><td lang='ar' dir='rtl'>مساعدة الآخرين</td></tr><tr><td>Fedakârlık</td><td>Self-sacrifice</td><td lang='ar' dir='rtl'>التضحية</td></tr><tr><td>Empati</td><td>Empathy</td><td lang='ar' dir='rtl'>التعاطف</td></tr><tr><td>Uluslararası iş birliği</td><td>International cooperation</td><td lang='ar' dir='rtl'>تعاون دولي</td></tr><tr><td>Sera gazı</td><td>Greenhouse gas</td><td lang='ar' dir='rtl'>غاز الدفيئة</td></tr><tr><td>Fosil yakıt</td><td>Fossil fuel</td><td lang='ar' dir='rtl'>وقود أحفوري</td></tr><tr><td>Sıfır emisyon</td><td>Net-zero emission</td><td lang='ar' dir='rtl'>صفر انبعاثات</td></tr><tr><td>Küreselleşme</td><td>Globalisation</td><td lang='ar' dir='rtl'>العولمة</td></tr><tr><td>E-ticaret</td><td>E-commerce</td><td lang='ar' dir='rtl'>تجارة إلكترونية</td></tr><tr><td>Orta Koridor</td><td>Middle Corridor</td><td lang='ar' dir='rtl'>الممر الأوسط</td></tr><tr><td>Popüler kültür</td><td>Popular culture</td><td lang='ar' dir='rtl'>الثقافة الشعبية</td></tr><tr><td>Salgın</td><td>Epidemic / pandemic</td><td lang='ar' dir='rtl'>وباء</td></tr><tr><td>Ormansızlaşma</td><td>Deforestation</td><td lang='ar' dir='rtl'>إزالة الغابات</td></tr><tr><td>Erozyon</td><td>Erosion</td><td lang='ar' dir='rtl'>التعرية</td></tr><tr><td>Biyolojik çeşitlilik</td><td>Biodiversity</td><td lang='ar' dir='rtl'>التنوع الحيوي</td></tr><tr><td>Geri dönüşüm</td><td>Recycling</td><td lang='ar' dir='rtl'>إعادة التدوير</td></tr><tr><td>Bilinçli tüketim</td><td>Conscious consumption</td><td lang='ar' dir='rtl'>استهلاك واعٍ</td></tr></tbody></table></section>
+</main>
+</body>
+</html>
